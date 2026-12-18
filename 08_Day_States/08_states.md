@@ -179,6 +179,30 @@ const rootElement = document.getElementById('root')
 ReactDOM.render(<App />, rootElement)
 ```
 
+### Updating state using the previous state
+
+Sometimes, the new state depends on the previous state. In such cases, we can pass a function to `this.setState()` instead of passing an object.
+
+React provides the pending state to this function, allowing us to calculate the next state using its latest value. This is especially useful when multiple state updates are queued before a re-render.
+
+```js
+// method which adds one to the state
+addOne = () => {
+  this.setState((prevState) => ({
+    count: prevState.count + 1,
+  }))
+}
+
+// method which subtracts one from the state
+minusOne = () => {
+  this.setState((prevState) => ({
+    count: prevState.count - 1,
+  }))
+}
+```
+
+Here, `prevState` represents the previous state, and we return an object containing the updated `count`.
+
 Let us do more example about state, in the following example we will develop small application which shows either a dog or cat.
 We can start by setting the initial state with cat then when it is clicked it will show dog and alternatively. We need one method which changes the animal alternatively. See the code below. If you want to see live click [here](https://codepen.io/Asabeneh/full/LYVxKpq).
 
