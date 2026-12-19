@@ -37,7 +37,6 @@ class App extends Component {
               name='firstName'
               placeholder='First Name'
               ref={this.firstName}
-              onChange={this.handleChange}
             />
           </div>
           <div>
@@ -46,7 +45,6 @@ class App extends Component {
               name='lastName'
               placeholder='Last Name'
               ref={this.lastName}
-              onChange={this.handleChange}
             />
           </div>
           <div>
@@ -55,7 +53,6 @@ class App extends Component {
               name='country'
               placeholder='Country'
               ref={this.country}
-              onChange={this.handleChange}
             />
           </div>
           <div>
@@ -64,7 +61,6 @@ class App extends Component {
               name='title'
               placeholder='Title'
               ref={this.title}
-              onChange={this.handleChange}
             />
           </div>
 
