@@ -42,7 +42,7 @@ const buttonWithStyles = (CompParam, name = 'default') => {
       color: '#ffffff',
     },
   ]
-  const { backgroundColor, color } = colors.find((c) => c.name === name)
+  const { backgroundColor, color } = colors.find((c) => c.name === name) || colors[0]
 
   const buttonStyles = {
     backgroundColor,
