@@ -78,7 +78,7 @@ Another HTML fields to get data from a form are textarea and select with options
 </select>
 ```
 
-Now, you know most of the fields we need to get data from a form. Let's start with an input with type text field. In the previous lessons, we saw different types of events and today we will focus on more of _onChange_ event type which triggers whenever an input field data changes. Input field has by default a memory to store input data but in this section we control that using state and we implement a controlled input. Today we will implement a controlled input.
+Now, you know most of the fields we need to get data from a form. Let's start with an input with type text field. In the previous lessons, we saw different types of events and today we will focus on more of _onChange_ event type which triggers whenever an input field data changes. Input field has by default a memory to store input data but in this section we control that using state and we implement a controlled input. A controlled input gets its value from React state. When you type, the `onChange` handler updates that state.
 
 ## Getting data from an input field
 
